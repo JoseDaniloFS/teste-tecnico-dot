@@ -1,0 +1,24 @@
+{
+  "name": "teste-tecnico-dot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoseDaniloFS/teste-tecnico-dot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoseDaniloFS/teste-tecnico-dot/issues"
+  },
+  "homepage": "https://github.com/JoseDaniloFS/teste-tecnico-dot#readme",
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}
